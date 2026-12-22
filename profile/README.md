@@ -22,7 +22,7 @@ Small tools and practical projects inspired by real-world needs.
 
 Exploring AI, automation, and new ways to solve everyday problems.
 
-## Our First Project
+## From the Workshop
 
 ### Local Translator
 
@@ -30,15 +30,24 @@ A browser translation tool that grew from a simple everyday need.
 
 [Explore Local Translator](https://github.com/TheThirdCup/local-translator)
 
+### Cup Relay · Beta
+
+Short personal-work handoffs between DeepSeek Harness desktops, without sharing a whole conversation or workspace. The beta targets DSH Desktop 0.3.0-rc.4; Windows installation has not yet been verified.
+
+[Explore Cup Relay](https://github.com/TheThirdCup/cup-relay) · [Beta releases](https://github.com/TheThirdCup/cup-relay/releases)
+
 ## Join the Conversation
 
 You don't have to be an experienced developer to join us.
 
 Share an idea, report a bug, ask a question, show something you've built, or simply join a conversation.
 
-- [Join us on DEV](https://dev.to/thethirdcup)
-- [GitHub Discussions](https://github.com/orgs/TheThirdCup/discussions)
-- [Explore our Community Repository](https://github.com/TheThirdCup/community)
+- [Visit the café website](https://thethirdcup.github.io/)
+- [Read and talk with writers on DEV](https://dev.to/thethirdcup)
+- [Share a story or early idea in Story Seeds](https://github.com/orgs/TheThirdCup/discussions/categories/story-seeds)
+- [Ask a question in Discussions](https://github.com/orgs/TheThirdCup/discussions)
+- Report a product issue: [Local Translator](https://github.com/TheThirdCup/local-translator/issues) · [Cup Relay](https://github.com/TheThirdCup/cup-relay/issues)
+- [Ask to join the organization](https://github.com/orgs/TheThirdCup/discussions/3) — membership is not required to participate in public discussions.
 
 ## What's Next?
 
