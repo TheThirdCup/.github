@@ -32,9 +32,9 @@ A browser translation tool that grew from a simple everyday need.
 
 ### Cup Relay · Beta
 
-Short personal-work handoffs between DeepSeek Harness desktops, without sharing a whole conversation or workspace. The beta targets DSH Desktop 0.3.0-rc.4; Windows installation has not yet been verified.
+Short personal-work handoffs between DeepSeek Harness desktops, without sharing a whole conversation or workspace. The beta targets DSH Desktop 0.3.0-rc.4. Installation and handoffs have been verified on Windows.
 
-[Explore Cup Relay](https://github.com/TheThirdCup/cup-relay) · [Beta releases](https://github.com/TheThirdCup/cup-relay/releases)
+[Explore Cup Relay](https://github.com/TheThirdCup/cup-relay) · [English README](https://github.com/TheThirdCup/cup-relay/blob/main/README.en.md) · [Beta releases](https://github.com/TheThirdCup/cup-relay/releases)
 
 ## Join the Conversation
 
